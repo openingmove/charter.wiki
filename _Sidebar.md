@@ -1,0 +1,17 @@
+<!-- Generated from docs/guide/ at v0.2.1. Do not edit it in the wiki. -->
+
+- [charter user manual](Home)
+- [Getting started](Getting-started)
+- [Install](Install)
+- [Skills](Skills)
+- [Contract syntax](Contract-syntax)
+- [Edit policies and history checks](Edit-policies)
+- [Commands](Commands)
+- [Git hooks](Git-hooks)
+- [GitHub Action](GitHub-Action)
+- [The agent rulebook](Agent-rulebook)
+- [The contract guard](Contract-guard)
+- [Severity profiles](Severity-profiles)
+- [Plugins](Plugins)
+- [Diagnostic codes](Diagnostic-codes)
+- [Development](Development)
