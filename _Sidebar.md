@@ -1,4 +1,4 @@
-<!-- Generated from docs/guide/ at v0.2.1. Do not edit it in the wiki. -->
+<!-- Generated from docs/guide/ at v0.3.0. Do not edit it in the wiki. -->
 
 - [charter user manual](Home)
 - [Getting started](Getting-started)

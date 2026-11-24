@@ -1,4 +1,4 @@
-> This page is generated from `docs/guide/` at `v0.2.1` in [the repository](https://github.com/openingmove/charter/tree/v0.2.1/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
+> This page is generated from `docs/guide/` at `v0.3.0` in [the repository](https://github.com/openingmove/charter/tree/v0.3.0/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
 
 # charter user manual
 
@@ -16,7 +16,7 @@ Editor-agnostic: plain Markdown with YAML frontmatter, Markdown links and/or `[[
 
 > **Beta.** charter is under active development. The command line, the contract format (`charter: 1`) and the skills may still change before 1.0; read the release notes before you upgrade, and pin a release tag in CI.
 >
-> Status: version 0.2.1, installed from this repository (not on PyPI). Delivered: the command line (`init`, `new`, `validate`, `describe`, `sweep`, `docs`, `survey`, `snapshot`, `plugin`), the optional agent, git and CI layers, and the Establish, Migrate and Evolve skills.
+> Status: version 0.3.0, installed from this repository (not on PyPI). Delivered: the command line (`init`, `new`, `validate`, `describe`, `sweep`, `docs`, `survey`, `snapshot`, `plugin`), the optional agent, git and CI layers, and the Establish, Migrate and Evolve skills.
 
 ## Pages
 

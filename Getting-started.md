@@ -1,4 +1,4 @@
-> This page is generated from `docs/guide/` at `v0.2.1` in [the repository](https://github.com/openingmove/charter/tree/v0.2.1/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
+> This page is generated from `docs/guide/` at `v0.3.0` in [the repository](https://github.com/openingmove/charter/tree/v0.3.0/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
 
 # Getting started
 
@@ -116,7 +116,7 @@ For a new knowledge base, run `charter init FOLDER --agents` instead. That works
 
 Without `agents:`, charter writes no agent file and never mentions agents. Details: [The agent rulebook](Agent-rulebook).
 
-**Git layer.** Inside a git repository, charter also judges edit policies (`read-only`, `create-only`), `updated-date` and `protected-region` against history. Outside one, those checks are skipped with an info diagnostic (such as `paths/edit-skipped`) whenever a check actually has to run; `validate --file` asks git only when an edit policy covers a named file or `updated-date` or `protected-region` is on, so it reports nothing about git otherwise. `--staged` and `--range` are usage errors (exit `2`) there. Git hooks that run charter at commit time are part of this layer. They are opt-in per clone: see [Git hooks](Git-hooks).
+**Git layer.** Inside a git repository, charter also judges edit policies (`read-only`, `create-only`), `updated-date` and `protected-region` against history. Outside one, those checks are skipped with an info diagnostic (such as `paths/edit-skipped`) whenever a check actually has to run; `validate --file` asks git only when a named file is missing from the working copy, an edit policy covers a named file, or `updated-date` or `protected-region` is on, so it reports nothing about git otherwise. `--staged` and `--range` are usage errors (exit `2`) there. Git hooks that run charter at commit time are part of this layer. They are opt-in per clone: see [Git hooks](Git-hooks).
 
 **CI layer.** The charter GitHub Action checks pull requests and pushes. Add it to a workflow: see [GitHub Action](GitHub-Action). It checks one contract per use, through its `config` input, so a repository with several knowledge bases uses it once per contract.
 
