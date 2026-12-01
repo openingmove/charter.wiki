@@ -1,4 +1,4 @@
-> This page is generated from `docs/guide/` at `v0.3.0` in [the repository](https://github.com/openingmove/charter/tree/v0.3.0/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
+> This page is generated from `docs/guide/` at `v0.3.1` in [the repository](https://github.com/openingmove/charter/tree/v0.3.1/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
 
 # GitHub Action
 
@@ -17,9 +17,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: openingmove/charter@v0.3.0
+      - uses: openingmove/charter@v0.3.1
         with:
-          ref: v0.3.0
+          ref: v0.3.1
 ```
 
 Give `ref` the same tag as `uses`. `uses` picks the action's own files; `ref` picks the charter it installs, and without it that is `main`.

@@ -1,9 +1,10 @@
-<!-- Generated from docs/guide/ at v0.3.0. Do not edit it in the wiki. -->
+<!-- Generated from docs/guide/ at v0.3.1. Do not edit it in the wiki. -->
 
 - [charter user manual](Home)
 - [Getting started](Getting-started)
 - [Install](Install)
 - [Skills](Skills)
+- [Writing a plugin](Writing-a-plugin)
 - [Contract syntax](Contract-syntax)
 - [Edit policies and history checks](Edit-policies)
 - [Commands](Commands)

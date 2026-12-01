@@ -1,4 +1,4 @@
-> This page is generated from `docs/guide/` at `v0.3.0` in [the repository](https://github.com/openingmove/charter/tree/v0.3.0/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
+> This page is generated from `docs/guide/` at `v0.3.1` in [the repository](https://github.com/openingmove/charter/tree/v0.3.1/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
 
 # Skills
 

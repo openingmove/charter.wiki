@@ -1,4 +1,4 @@
-> This page is generated from `docs/guide/` at `v0.3.0` in [the repository](https://github.com/openingmove/charter/tree/v0.3.0/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
+> This page is generated from `docs/guide/` at `v0.3.1` in [the repository](https://github.com/openingmove/charter/tree/v0.3.1/docs/guide). Do not edit it in the wiki: change the guide in the repository, and the next release updates this page.
 
 # Contract syntax
 
@@ -124,7 +124,7 @@ kinds:
 - A `unique` field's value must not appear on any other note of the kind, variants included. Each note sharing it gets `ids/duplicate` naming the others; uniqueness is judged against the whole knowledge base even under `--file`. A field `unique` in one variant but not another is one-sided: only notes of the variant that declares it `unique` are reported, though they are compared with every note of the kind. `unique` applies to single-value fields. Missing values, and values of the wrong type, are left to `schema`.
 - `collection.count` is the number of notes the kind must have (`ids/count`). `collection.contiguous` names an `int` field of the kind whose values must run without gaps (`ids/gap`), from the field's `range` minimum if it has one, otherwise from its smallest value, up to its largest value (or the `range` maximum, past which values are `schema/range`). Every note of the kind counts, including notes of a variant and notes whose `variant_by` value names no variant. Both are reported at the `collection` in `charter.yaml`, and `--file` runs report them whenever one of the files is a note of the kind, a note of the kind deleted from the working copy that git still tracks (its kind is read from `HEAD`), or `charter.yaml` itself.
 
-For a complete contract to read or try, see the example knowledge base in [`examples/garden`](https://github.com/openingmove/charter/blob/v0.3.0/examples/garden): four kinds (one with a variant), vocabularies, link fields, path policies, templates, a generated `CHARTER.md` and an `AGENTS.md` linking to it. Run `charter validate --all` from that folder.
+For a complete contract to read or try, see the example knowledge base in [`examples/garden`](https://github.com/openingmove/charter/blob/v0.3.1/examples/garden): four kinds (one with a variant), vocabularies, link fields, path policies, templates, a generated `CHARTER.md` and an `AGENTS.md` linking to it. Run `charter validate --all` from that folder.
 
 ## Links
 
